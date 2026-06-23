@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anna Julia | Portfólio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#fff;
+    color:#555;
+    overflow-x:hidden;
+
+}
+
+
+/* FUNDO COM PARTÍCULAS */
+
+.particulas{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+
+    left:0;
+
+    z-index:-1;
+
+    overflow:hidden;
+
+}
+
+.particulas span{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    background:#ffd6e7;
+
+    border-radius:50%;
+
+    opacity:.5;
+
+    animation:subir linear infinite;
+
+}
+
+@keyframes subir{
+
+0%{
+
+transform:translateY(0) rotate(0deg);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:.5;
+
+}
+
+100%{
+
+transform:translateY(-110vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+
+
+/* HEADER */
+
+header{
+
+height:100vh;
+
+background:linear-gradient(
+135deg,
+#ffeaf3,
+#ffffff
+);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+
+header h1{
+
+font-size:4rem;
+
+color:#ff69b4;
+
+animation:aparecer 1s;
+
+}
+
+
+header p{
+
+margin-top:20px;
+
+font-size:1.3rem;
+
+max-width:700px;
+
+line-height:1.7;
+
+animation:aparecer 1.5s;
+
+}
+
+
+.botao{
+
+margin-top:35px;
+
+padding:15px 35px;
+
+background:#ff9ac6;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:30px;
+
+font-weight:bold;
+
+transition:.3s;
+
+animation:aparecer 2s;
+
+}
+
+
+.botao:hover{
+
+background:#ff69b4;
+
+transform:scale(1.05);
+
+}
+
+
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* SEÇÕES */
+
+section{
+
+padding:80px 10%;
+
+}
+
+
+h2{
+
+text-align:center;
+
+font-size:2.7rem;
+
+color:#ff69b4;
+
+margin-bottom:40px;
+
+}
+
+
+
+/* SOBRE */
+
+.sobre{
+
+background:#fff7fa;
+
+padding:50px;
+
+border-radius:30px;
+
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+text-align:center;
+
+}
+
+
+.sobre p{
+
+font-size:1.2rem;
+
+line-height:2;
+
+}
+
+
+
+/* PROJETOS */
+
+.projetos{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+
+.card{
+
+background:white;
+
+padding:30px;
+
+border-radius:25px;
+
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+transition:.3s;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+.card::before{
+
+content:"🌸";
+
+position:absolute;
+
+font-size:4rem;
+
+right:-15px;
+
+top:-10px;
+
+opacity:.2;
+
+}
+
+
+.card h3{
+
+color:#ff69b4;
+
+margin-bottom:20px;
+
+}
+
+
+.card p{
+
+line-height:1.7;
+
+margin-bottom:25px;
+
+}
+
+
+.card a{
+
+text-decoration:none;
+
+background:#ffd6e7;
+
+color:#ff1493;
+
+padding:10px 20px;
+
+border-radius:20px;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+
+.card a:hover{
+
+background:#ffb6d4;
+
+}
+
+
+
+/* ESTATÍSTICAS */
+
+.estatisticas{
+
+background:#fff7fa;
+
+}
+
+
+.stats{
+
+display:flex;
+
+justify-content:center;
+
+gap:40px;
+
+flex-wrap:wrap;
+
+}
+
+
+.stat{
+
+background:white;
+
+padding:30px;
+
+width:220px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+.stat h3{
+
+font-size:3rem;
+
+color:#ff69b4;
+
+}
+
+
+.stat p{
+
+margin-top:10px;
+
+}
+
+
+
+/* FOOTER */
+
+footer{
+
+background:#ffd6e7;
+
+padding:30px;
+
+text-align:center;
+
+margin-top:50px;
+
+}
+
+
+footer h3{
+
+color:#ff1493;
+
+}
+
+
+footer p{
+
+margin-top:10px;
+
+}
+
+
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+header h1{
+
+font-size:2.8rem;
+
+}
+
+header p{
+
+font-size:1rem;
+
+}
+
+.sobre{
+
+padding:30px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="particulas"></div>
+
+
+
+<header>
+
+<h1>Anna Julia Mangueira Souza</h1>
+
+<p>
+
+Estudante do 2º ano do Técnico em TI, apaixonada por tecnologia e programação.
+
+</p>
+
+<a href="#projetos" class="botao">
+
+Ver meus projetos 💗
+
+</a>
+
+</header>
+
+
+
+<section>
+
+<h2>Sobre Mim</h2>
+
+<div class="sobre">
+
+<p>
+
+Meu nome é <strong>Anna Julia Mangueira Souza</strong>, tenho <strong>16 anos</strong> e estudo no <strong>Colégio Raphael Di Santo</strong>.
+
+Atualmente estou cursando o <strong>2º ano do Técnico em Tecnologia da Informação (TI)</strong>, onde venho aprendendo e desenvolvendo projetos relacionados à programação e tecnologia.
+
+</p>
+
+</div>
+
+</section>
+
+
+
+
+<section id="projetos">
+
+<h2>Meus Projetos</h2>
+
+<div class="projetos">
+
+
+
+<div class="card">
+
+<h3>Pokémon</h3>
+
+<p>
+
+Projeto inspirado no universo Pokémon, desenvolvido para explorar programação e criatividade.
+
+</p>
+
+<a href="https://github.com/annajulia17382/pokemon.git" target="_blank">
+
+Abrir Projeto
+
+</a>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>Annaju Artits</h3>
+
+<p>
+
+Projeto artístico e criativo com foco em design e apresentação de conteúdos.
+
+</p>
+
+<a href="https://github.com/annajulia17382/annaju.artits.git" target="_blank">
+
+Abrir Projeto
+
+</a>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>Jogos API</h3>
+
+<p>
+
+Projeto utilizando API para trabalhar com informações relacionadas a jogos.
+
+</p>
+
+<a href="https://github.com/annajulia17382/Jogos-API.git" target="_blank">
+
+Abrir Projeto
+
+</a>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>NajuFrases</h3>
+
+<p>
+
+Projeto desenvolvido para compartilhar frases e praticar programação.
+
+</p>
+
+<a href="https://github.com/annajulia17382/NajuFrases.git" target="_blank">
+
+Abrir Projeto
+
+</a>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+<section class="estatisticas">
+
+<h2>Minha Jornada</h2>
+
+<div class="stats">
+
+<div class="stat">
+
+<h3>4+</h3>
+
+<p>Projetos publicados</p>
+
+</div>
+
+<div class="stat">
+
+<h3>16</h3>
+
+<p>Anos</p>
+
+</div>
+
+<div class="stat">
+
+<h3>2º</h3>
+
+<p>Ano Técnico em TI</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<h3>Anna Julia Mangueira Souza</h3>
+
+<p>
+
+Feito com 💗 e muito código.
+
+</p>
+
+</footer>
+
+
+
+<script>
+
+const particulas = document.querySelector(".particulas");
+
+for(let i=0;i<50;i++){
+
+const p=document.createElement("span");
+
+const size=Math.random()*12+5;
+
+p.style.width=size+"px";
+
+p.style.height=size+"px";
+
+p.style.left=Math.random()*100+"vw";
+
+p.style.animationDuration=
+
+(Math.random()*10+8)+"s";
+
+p.style.animationDelay=
+
+Math.random()*5+"s";
+
+particulas.appendChild(p);
+
+}
+
+</script>
+
+<!-- ================= NAVBAR ================= -->
+
+<style>
+
+nav{
+
+position:fixed;
+
+top:20px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+background:rgba(255,255,255,0.6);
+
+backdrop-filter:blur(15px);
+
+padding:15px 30px;
+
+border-radius:40px;
+
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+z-index:1000;
+
+}
+
+nav ul{
+
+display:flex;
+
+gap:30px;
+
+list-style:none;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:#ff69b4;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#ff1493;
+
+}
+
+@media(max-width:768px){
+
+nav{
+
+width:90%;
+
+padding:15px;
+
+}
+
+nav ul{
+
+justify-content:center;
+
+gap:15px;
+
+font-size:14px;
+
+}
+
+}
+
+</style>
+
+<nav>
+
+<ul>
+
+<li><a href="#">Início</a></li>
+
+<li><a href="#sobre">Sobre</a></li>
+
+<li><a href="#projetos">Projetos</a></li>
+
+<li><a href="#tecnologias">Tecnologias</a></li>
+
+</ul>
+
+</nav>
+
+
+
+<!-- ================= TECNOLOGIAS ================= -->
+
+<section id="tecnologias">
+
+<h2>Tecnologias que estou estudando</h2>
+
+<div class="projetos">
+
+<div class="card">
+
+<h3>HTML</h3>
+
+<p>
+Estruturação de páginas web modernas e responsivas.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>CSS</h3>
+
+<p>
+Estilização, animações e design de interfaces.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>JavaScript</h3>
+
+<p>
+Criação de interatividade e funcionalidades dinâmicas.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Python</h3>
+
+<p>
+Lógica de programação, automação e desenvolvimento.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= GITHUB ================= -->
+
+<section>
+
+<h2>Meu GitHub</h2>
+
+<div class="sobre">
+
+<p>
+
+Você pode visitar meu perfil e acompanhar todos os meus projetos e minha evolução na programação.
+
+</p>
+
+<br>
+
+<a
+href="https://github.com/annajulia17382"
+target="_blank"
+class="botao">
+
+Visitar meu GitHub 
+
+</a>
+
+</div>
+
+</section>
+</body>
+</html>
